@@ -3,7 +3,7 @@ import { Activity, AlertCircle, ArrowDownRight, ArrowUpRight, BadgeCheck, Bankno
 import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 
 type AnyObj = Record<string, any>
-const API = (import.meta.env.VITE_API_URL || 'https://disputeiq-api.onrender.com').replace(/\/$/, '')
+const API = (import.meta.env.VITE_API_URL || 'https://disputeiq-api-qghn.onrender.com').replace(/\/$/, '')
 const nav = [
   { id: 'Overview', icon: LayoutDashboard }, { id: 'Dispute cases', icon: ClipboardList },
   { id: 'Agent activity', icon: Bot }, { id: 'Risk insights', icon: BrainCircuit }, { id: 'Explainability', icon: FileSearch },
