@@ -1,0 +1,64 @@
+{
+  "n_rows": 2177,
+  "positive_proxy_labels": 108,
+  "positive_proxy_rate": 0.04960955443270556,
+  "precision": 0.9629629629629629,
+  "recall": 0.7878787878787878,
+  "f1": 0.8666666666666667,
+  "roc_auc": 0.9968409968409968,
+  "confusion_matrix": [
+    [
+      517,
+      1
+    ],
+    [
+      7,
+      26
+    ]
+  ],
+  "runtime_seconds": 0.407,
+  "label_definition": "Weak heuristic proxy labels; not ground-truth fraud labels.",
+  "validation_note": "Because proxy labels are generated from heuristics related to input features, metrics quantify reproduction of the synthetic labelling policy, not independent real-world fraud generalisation.",
+  "split_strategy": "GroupShuffleSplit by account to reduce account-history leakage.",
+  "random_state": 42,
+  "features": [
+    "log_amount",
+    "amount_to_median",
+    "hour",
+    "is_night",
+    "new_counterparty",
+    "balance_drain_ratio",
+    "is_online",
+    "is_transfer",
+    "recent_txn_count",
+    "status_exception",
+    "is_weekend"
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9866412213740458,
+      "recall": 0.9980694980694981,
+      "f1-score": 0.9923224568138196,
+      "support": 518.0
+    },
+    "1": {
+      "precision": 0.9629629629629629,
+      "recall": 0.7878787878787878,
+      "f1-score": 0.8666666666666667,
+      "support": 33.0
+    },
+    "accuracy": 0.985480943738657,
+    "macro avg": {
+      "precision": 0.9748020921685043,
+      "recall": 0.8929741429741429,
+      "f1-score": 0.9294945617402431,
+      "support": 551.0
+    },
+    "weighted avg": {
+      "precision": 0.9852231042641261,
+      "recall": 0.985480943738657,
+      "f1-score": 0.9847967924311408,
+      "support": 551.0
+    }
+  }
+}
