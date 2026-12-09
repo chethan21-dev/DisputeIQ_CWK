@@ -1,0 +1,31 @@
+﻿case_id,ticket_created_at_utc,account_id,customer_complaint,dispute_category,reported_amount_gbp,reported_transaction_date,reported_channel,illustrative_expected_routing,illustrative_case_status
+DSP-0001,2026-10-14T09:12:00Z,ACC1001,I was charged twice for withdrawing £200 at the ATM on 14 October. Please check both debits.,Duplicate charge,200,14-10-2026,ATM,Escalate for manual review,Open
+DSP-0002,2026-10-14T10:35:00Z,ACC1002,The ATM debited £100 from my account but no cash came out.,Failed ATM withdrawal,100,14-10-2026,ATM,Escalate to ATM operations,Open
+DSP-0003,2026-10-15T08:20:00Z,ACC1003,A cheque deposit for £450 has been returned unpaid. I need to understand why.,Returned unpaid cheque,450,12-10-2026,Branch,Escalate to cheque operations,Open
+DSP-0004,2026-10-15T11:02:00Z,ACC1004,I do not recognise an online payment of £79.99 made yesterday.,Unrecognised transaction,79.99,14-10-2026,Online,Escalate to fraud team,Open
+DSP-0005,2026-10-16T13:45:00Z,ACC1005,Can you explain a card payment of £32.50 to North Market on 15 October?,Transaction information enquiry,32.5,15-10-2026,Card,Provide transaction information,Resolved
+DSP-0006,2026-10-16T15:18:00Z,ACC1006,There are two identical card payments of £48.00 to the same shop within a few minutes.,Duplicate charge,48,16-10-2026,Card,Escalate for manual review,Open
+DSP-0007,2026-10-17T09:05:00Z,ACC1007,"My account shows a £250 cash withdrawal, but I only received £200 from the machine.",ATM cash discrepancy,250,17-10-2026,ATM,Escalate to ATM operations,Open
+DSP-0008,2026-10-17T12:40:00Z,ACC1008,I think my debit card details may have been used for a purchase I did not make.,Unrecognised transaction,126.4,16-10-2026,Card,Escalate to fraud team,Open
+DSP-0009,2026-10-18T08:55:00Z,ACC1009,Please tell me what the £12.00 account fee on my statement relates to.,Transaction information enquiry,12,17-10-2026,Account,Provide transaction information,Resolved
+DSP-0010,2026-10-18T16:10:00Z,ACC1010,"A transfer of £1,250 is showing as completed, but the recipient says they have not received it.",Transfer dispute,1250,18-10-2026,Online,Request further information,Open
+DSP-0011,2026-10-19T07:30:00Z,ACC1011,I made a £65 contactless payment but the merchant says it was declined. My balance still changed.,Payment status dispute,65,18-10-2026,Card,Request further information,Open
+DSP-0012,2026-10-19T14:22:00Z,ACC1012,I was charged £19.99 for a subscription after cancelling it.,Recurring payment dispute,19.99,19-10-2026,Online,Request further information,Open
+DSP-0013,2026-10-20T10:01:00Z,ACC1013,A cash withdrawal of £300 at 02:15 is not mine.,Unrecognised transaction,300,20-10-2026,ATM,Escalate to fraud team,Open
+DSP-0014,2026-10-20T12:17:00Z,ACC1014,I deposited £700 at the branch but the amount credited is only £500.,Deposit discrepancy,700,20-10-2026,Branch,Escalate to branch operations,Open
+DSP-0015,2026-10-21T09:44:00Z,ACC1015,"The same online order appears twice on my statement, both for £84.20.",Duplicate charge,84.2,20-10-2026,Online,Escalate for manual review,Open
+DSP-0016,2026-10-21T15:03:00Z,ACC1016,I need details of a £140 transfer to Greenway Services dated 20 October.,Transaction information enquiry,140,20-10-2026,Online,Provide transaction information,Resolved
+DSP-0017,2026-10-22T08:28:00Z,ACC1017,"My cheque for £1,100 was returned unpaid even though I believe funds were available.",Returned unpaid cheque,1100,21-10-2026,Branch,Escalate to cheque operations,Open
+DSP-0018,2026-10-22T11:50:00Z,ACC1018,I was charged £55 for a transaction that I cancelled at the merchant.,Cancelled payment dispute,55,21-10-2026,Card,Request further information,Open
+DSP-0019,2026-10-23T07:42:00Z,ACC1019,"There is an online transfer of £2,400 to a new payee that I did not authorise.",Unrecognised transaction,2400,23-10-2026,Online,Escalate to fraud team,Open
+DSP-0020,2026-10-23T13:26:00Z,ACC1020,The ATM receipt says £80 withdrawn but my account has been debited £100.,ATM cash discrepancy,100,23-10-2026,ATM,Escalate to ATM operations,Open
+DSP-0021,2026-10-24T10:14:00Z,ACC1021,Can you confirm whether my £25.75 card payment on 23 October was processed?,Transaction information enquiry,25.75,23-10-2026,Card,Provide transaction information,Resolved
+DSP-0022,2026-10-24T16:32:00Z,ACC1022,I see three identical £15.00 payments to the same merchant today.,Duplicate charge,15,24-10-2026,Card,Escalate for manual review,Open
+DSP-0023,2026-10-25T09:09:00Z,ACC1023,A £560 incoming transfer was reversed. I do not understand the reversal.,Reversed transfer,560,24-10-2026,Online,Request further information,Open
+DSP-0024,2026-10-25T12:58:00Z,ACC1024,"A card payment of £210 appears on my statement, but I was not in that location.",Unrecognised transaction,210,25-10-2026,Card,Escalate to fraud team,Open
+DSP-0025,2026-10-26T08:16:00Z,ACC1025,My cash deposit of £320 has not appeared in my account balance.,Missing deposit,320,25-10-2026,ATM,Request further information,Open
+DSP-0026,2026-10-26T14:47:00Z,ACC1026,Please explain why a £7.50 fee was applied to my account.,Fee enquiry,7.5,26-10-2026,Account,Provide transaction information,Resolved
+DSP-0027,2026-10-27T11:33:00Z,ACC1027,I paid £95 online but the merchant has no record of my order and the payment is pending.,Pending payment dispute,95,27-10-2026,Online,Request further information,Open
+DSP-0028,2026-10-28T07:58:00Z,ACC1028,I did not make the £680 card-not-present purchase shown this morning.,Unrecognised transaction,680,28-10-2026,Online,Escalate to fraud team,Open
+DSP-0029,2026-10-28T13:11:00Z,ACC1029,"Two ATM withdrawals of £100 appear on my statement, but I only made one withdrawal.",Duplicate charge,100,28-10-2026,ATM,Escalate for manual review,Open
+DSP-0030,2026-10-29T15:29:00Z,ACC1030,"I want to know the date, merchant and status of a £43.60 transaction.",Transaction information enquiry,43.6,28-10-2026,Card,Provide transaction information,Resolved
