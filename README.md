@@ -1,6 +1,6 @@
 # DisputeIQ — Multi-Agent Banking Dispute Decision Support
 
-DisputeIQ is an MSc Intelligent Systems demonstrator that coordinates seven specialist agents to analyse synthetic banking transaction disputes. It combines a React + TypeScript frontend with a FastAPI backend.
+DisputeIQ is a system that coordinates seven specialist agents to analyse synthetic banking transaction disputes. It combines a React + TypeScript frontend with a FastAPI backend.
 
 ## Architecture
 
